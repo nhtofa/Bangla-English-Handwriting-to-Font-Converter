@@ -9,10 +9,12 @@ Draw **ক** and **A** in your own hand, then type with both in the same font. L
 ## Make your first font
 
 1. **Choose a glyph.** In the [studio](https://nhtofa.github.io/Bangla-English-Handwriting-to-Font-Converter/studio.html), select **Bangla → ক**. Draw it with a finger, pen or mouse, or import a tightly cropped PNG, JPEG or WebP. Keep the whole letter and its dots; leave out ruled lines and neighboring letters.
-2. **Save it, then add another.** Select **Save glyph**. Switch to **English → A**, draw or import it, and save again. You don’t have to fill the alphabet: unedited shapes use the starter font.
+2. **Save it, then add another.** Select **Save glyph**. Switch to **English → A**, draw or import it, and save again. You can export after just one saved letter; you don’t have to fill the alphabet.
 3. **Name, export and type.** Give the family a distinct name, such as `Riverbank Hand`. Select **Download .ttf**, then type `কাগজ · A page` in the preview. Export before closing or reloading the tab; the studio does not keep a project history.
 
-The selector offers **107 Bangla targets** (including 14 conjuncts) and **94 English/ASCII targets**. **ক and ক্ষ are different drawing targets.** Some words use contextual forms the editor does not expose. The studio keeps the starter’s rules for joining and positioning; replacing one character does not redraw every word containing it. It is a glyph editor, not whole-page OCR or a Bengali keyboard.
+**What changes when you draw a letter?** Most letters you skip keep their starter shapes. Some share parts: draw **অ** and leave **আ** alone, and **আ** will use your handwritten **অ**. In contrast, **ক্ষ** has its own drawing slot; editing **ক** does not redraw it.
+
+The selector offers **107 Bangla targets** (including 14 conjuncts) and **94 English/ASCII targets**. The font keeps the starter’s rules for joining letters and positioning marks, including forms the editor does not list. The studio edits individual glyphs; it isn’t whole-page OCR or a Bengali keyboard.
 
 <details>
 <summary>See the workbench with a saved letter</summary>

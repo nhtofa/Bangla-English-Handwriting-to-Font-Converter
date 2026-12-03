@@ -43,7 +43,7 @@ async function boot() {
   const byId = new Map(targets.map(t=>[t.id,t]));
   const active = () => byId.get(s.current);
   let busy=false, pointer=null, last=null, padHasInk=false, revision=0, exported=0, previousURL=null, previousFace=null, serial=0;
-  const latest = 'Unedited shapes come from the starter; some combinations reuse your edited components.';
+
   const exportMessage = text => { el('export-result').textContent = text; };
   const targetLabel = t => t.label || t.text;
   function wipe() { ctx.fillStyle='#fff'; ctx.fillRect(0,0,pad.width,pad.height); padHasInk=false; }
@@ -90,7 +90,7 @@ async function boot() {
           if(action==='edit') { switchTo(t); glyphs.focus(); return; }
           if (!window.confirm(`Remove ${t.text} from this font?${s.current===id && s.dirty?' This also discards the unsaved ink on its pad.':''}`)) return;
           s.remove(id); revision++; if(s.current===id) { wipe(); s.discard(); }
-          drawList(); renderControls(); (el('saved-list').querySelector('button') || glyphs).focus(); say(`Removed ${t.text}. Its base design will be used.`);
+          drawList(); renderControls(); (el('saved-list').querySelector('button') || glyphs).focus(); say(`Removed your saved drawing for ${targetLabel(t)}.`);
         }); li.append(b);
       } return li;
     }));
@@ -151,9 +151,9 @@ async function boot() {
         const face=new FontFace(`StudioProof${++serial}`,bytes); await face.load(); document.fonts.add(face);
         if(previousFace) document.fonts.delete(previousFace); previousFace=face;
         preview.style.fontFamily=`"${face.family}", "Studio Base", sans-serif`;
-        el('proof-note').textContent=`Showing your last export: ${family}. ${latest}`;
+        el('proof-note').textContent=`Showing your last export: ${family}.`;
         el('try-export').hidden=false; exportMessage(`Exported ${family}. Your font is ready to preview.`);
-      } catch { el('try-export').hidden=true; preview.style.removeProperty('font-family'); el('proof-note').textContent=`Browser preview unavailable; showing the base font. ${latest}`; exportMessage('Font downloaded. This browser could not load the preview.'); }
+      } catch { el('try-export').hidden=true; preview.style.removeProperty('font-family'); el('proof-note').textContent='Browser preview unavailable; showing the starter font.'; exportMessage('Font downloaded. This browser could not load the preview.'); }
     } catch(err) { exportMessage(`Export failed. ${err.message || 'Try again.'} Your saved glyphs are still here.`); }
     finally { lock(false); }
   };

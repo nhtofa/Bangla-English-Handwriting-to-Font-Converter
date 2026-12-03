@@ -76,6 +76,10 @@ async function landing(page,width) {
   assert.ok((await page.$eval('#specimen-text',e=>e.value)).includes('০১২৩৪৫৬৭৮৯'));
   await tabTo(page,studio); await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.keyboard.press('Enter')]);
   assert.equal(new URL(page.url()).pathname,new URL('studio.html',base).pathname);
+  const project = 'Bangla English Handwriting to Font Converter';
+  assert.ok((await page.title()).includes(project), 'the studio tab should identify the project');
+  assert.ok(await page.$$eval('header, footer', (regions, name) => regions.some(region =>
+    region.innerText.toLowerCase().includes(name.toLowerCase())), project), 'visitors need the project name on the studio page');
   await fits(page,width); report.checks.push({width,landing:'keyboard specimen and studio navigation',kit:href});
 }
 async function downloadFile() {
