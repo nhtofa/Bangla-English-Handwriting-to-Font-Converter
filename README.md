@@ -1,18 +1,48 @@
-Boichitro Notebook Hand 2 • Regular 2.000
-বাংলা হাতের লেখার ফন্ট — দ্বিতীয় সংস্করণ
+# Bangla English Handwriting to Font Converter
 
-TRY BEFORE INSTALLING
-Extract the ZIP, then open Try-the-font.html in a modern browser. Select the sample and type or paste Bengali. No installation or internet is needed. The page embeds this exact TTF; typed text is not sent anywhere.
+Draw **ক** and **A** in your own hand, then type with both in the same font. Lipi Lab turns individual letter drawings or cropped images into an installable **TrueType (.ttf)** file. Your handwriting stays in your browser.
 
-INSTALL ON WINDOWS
-Right-click BoichitroNotebookHand2-Regular.ttf → Install. Reopen Word or the writing app, select “Boichitro Notebook Hand 2”, and type with a Unicode Bengali keyboard (for example, Avro in Unicode mode). In Windows 11, Install may be under “Show more options”. The first version can remain installed. Existing documents keep their old family until you select the new one.
+**[Open the font studio →](https://nhtofa.github.io/Bangla-English-Handwriting-to-Font-Converter/studio.html)**　·　[Try the finished Bengali specimen](https://nhtofa.github.io/Bangla-English-Handwriting-to-Font-Converter/#specimen)　·　[বাংলা নির্দেশিকা](docs/বাংলা.md)
 
-MACOS
-Double-click the TTF → Install in Font Book. Select the new family in a Bengali-shaping-aware application. This is a font, not an IME or a legacy ANSI/Bijoy converter.
+![From pen to type. The Bengali word কলম, meaning pen, set in Boichitro Notebook Hand 2.](docs/images/cover.png)
 
-WHAT CHANGED
-Try: হয়েছে, পৃথক, অপরূপ, জনগোষ্ঠী, অঞ্চল, সমুদ্র, সমভূমি, স্রোত, স্মিথ, ০১২৩৪৫৬৭৮৯.
-The blue notebook handwriting supplies the directly traced forms. Where the page does not show a usable form, the font reuses handwriting components or adapts a conventional shape to the pen style. In particular, the ten Bengali digits are estimates, not a record of how this writer actually wrote numbers. Font-notes.txt explains the distinction; Before-and-after.png compares the actual fonts.
+## Make your first font
 
-SHARING
-Keep OFL.txt with the font (SIL Open Font License 1.1). Based on Noto Sans Bengali Regular 2.002; copyright and license are retained in the font. No original photo or notebook crop is included in this ZIP.
+1. **Choose a glyph.** In the [studio](https://nhtofa.github.io/Bangla-English-Handwriting-to-Font-Converter/studio.html), select **Bangla → ক**. Draw it with a finger, pen or mouse, or import a tightly cropped PNG, JPEG or WebP. Keep the whole letter and its dots; leave out ruled lines and neighboring letters.
+2. **Save it, then add another.** Select **Save glyph**. Switch to **English → A**, draw or import it, and save again. You don’t have to fill the alphabet: unedited shapes use the starter font.
+3. **Name, export and type.** Give the family a distinct name, such as `Riverbank Hand`. Select **Download .ttf**, then type `কাগজ · A page` in the preview. Export before closing or reloading the tab; the studio does not keep a project history.
+
+The selector includes Bengali letters, digits, signs and selected conjuncts, plus English letters, digits and punctuation. **ক and ক্ষ are different drawing targets.** Some words use contextual forms the editor does not expose. The studio keeps the starter’s rules for joining and positioning; replacing one character does not redraw every word containing it. It is a glyph editor, not whole-page OCR or a Bengali keyboard.
+
+## Prefer a ready-made Bengali font?
+
+**[Download the offline specimen kit (.zip)](https://nhtofa.github.io/Bangla-English-Handwriting-to-Font-Converter/Boichitro-Notebook-Hand-2.zip)** · [Download just the sample font (.ttf)](https://nhtofa.github.io/Bangla-English-Handwriting-to-Font-Converter/BoichitroNotebookHand2-Regular.ttf)
+
+Extract the ZIP and open **`Try-the-font.html`**. Type `স্রোত`, `পৃথক` or `সমুদ্র` to see **Boichitro Notebook Hand 2** without installing anything or connecting to the internet. This kit is a finished **Bengali** specimen; it is not the bilingual studio starter.
+
+The sample combines direct handwriting traces, reused pen shapes and modeled forms. The Bengali numerals are estimates, not traced examples of the writer’s digits. [Compare the two font versions](Before-and-after.png) or [read the glyph provenance](Font-notes.txt). No original notebook photograph or crops are included.
+
+### Install a downloaded TTF
+
+- **Windows:** Right-click the `.ttf` → **Install** (on Windows 11 this may be under **Show more options**). Reopen Word or your writing app and select the family name you exported, or **Boichitro Notebook Hand 2** for the sample.
+- **macOS:** Double-click the `.ttf`, install it with **Font Book**, then choose that family in your app. Use a Unicode Bengali keyboard for Bangla text; switching fonts does not convert legacy Bijoy/ANSI text.
+
+## Run the studio locally
+
+The website is static; it doesn't need a build, an account or an API key. In a clone of this repository:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open **<http://127.0.0.1:8000/studio.html>**. On Windows, use `py -m http.server 8000 --bind 127.0.0.1`. Serve the studio over HTTP rather than double-clicking `studio.html`; it loads local JavaScript modules and a font template. The separate offline specimen HTML works by double-clicking.
+
+| For readers and contributors | Where to look |
+| --- | --- |
+| Bangla walk-through | [বাংলায় ফন্ট বানানোর নিয়ম](docs/বাংলা.md) |
+| Why the interface and README are designed this way | [Design notes: GitHub Docs, W3C WAI, WCAG and Bengali shaping](docs/design.md) |
+| Starter font, editable glyphs and upstream attribution | [Studio font sources](web/font/SOURCES.md) |
+| Check the drawing, download and rendered font | [Browser and font acceptance checks](qa/README.md) |
+| Problem with the editor or a particular letter? | [Report an issue](https://github.com/nhtofa/Bangla-English-Handwriting-to-Font-Converter/issues). Include the Unicode text and browser; you don’t need to share private handwriting. |
+
+**Font licensing:** Both font lines are based on Noto Sans Bengali under the SIL Open Font License 1.1. Share the [studio license](web/font/OFL.txt) with fonts you export, and the [specimen license](OFL.txt) with Boichitro Notebook Hand 2.

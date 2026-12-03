@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bangla English Handwriting to Font Converter · Lipi Lab</title>
+  <meta name="description" content="Draw a Bangla or English letter, or import a crop of your handwriting. Make a TrueType font on your device, or try a finished Bengali notebook font.">
+  <meta name="theme-color" content="#f8f6ed">
+  <link rel="icon" href="web/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="web/base.css"><link rel="stylesheet" href="web/home.css">
+  <script type="module" src="web/specimen.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast wrap">
+  <a class="wordmark" href="./index.html" aria-label="Lipi Lab home"><img src="web/mark.svg" width="37" height="37" alt=""><span>Lipi Lab</span></a>
+  <nav aria-label="Primary"><a href="#specimen">Specimen</a><a href="https://github.com/nhtofa/Bangla-English-Handwriting-to-Font-Converter/blob/main/docs/বাংলা.md" lang="bn">বাংলা নির্দেশিকা</a><a class="nav-studio" href="studio.html">Font studio <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <div class="hero wrap">
+    <div class="intro">
+      <p class="kicker"><span class="rule"></span> Bangla &amp; English <span aria-hidden="true">/</span> Type workshop</p>
+      <h1>Your handwriting,<br><em>now a font.</em></h1>
+      <p class="lead">Draw a letter or bring a small crop of your handwriting. Turn your Bangla and English letters into one font you can type with.</p>
+      <div class="actions"><a class="btn primary" href="studio.html">Make a font <span aria-hidden="true">→</span></a><a class="text-action" href="#specimen">Try the sample <span aria-hidden="true">↓</span></a></div>
+      <p class="local-note"><svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17"><rect x="4" y="8" width="12" height="9" rx="2"/><path d="M6.7 8V5.7a3.3 3.3 0 1 1 6.6 0V8"/></svg> No sign-in. Your handwriting stays on your device.</p>
+    </div>
+    <figure class="proof">
+      <div class="proof-top"><span>Specimen <b>01</b></span><span lang="bn">বাংলা</span></div>
+      <div class="proof-body"><span class="register tl" aria-hidden="true">+</span><span class="register br" aria-hidden="true">+</span><span class="hero-glyph" lang="bn">কলম</span></div>
+      <figcaption><div><small>From the collection</small><strong>Boichitro Notebook Hand 2</strong></div><span class="edition" aria-hidden="true">BN<span>/</span>02</span></figcaption>
+    </figure>
+  </div>
+  <section class="specimen-section" id="specimen" aria-labelledby="specimen-heading">
+    <div class="wrap"><div class="section-head"><div><p class="kicker"><span class="rule"></span> 01 / The specimen desk</p><h2 id="specimen-heading">Try the notebook hand.</h2></div><p>This is the finished Bengali sample, not your studio draft. Type a word to see how its letters join.</p></div>
+      <div class="proof-panel"><div class="spec-head"><div><label for="specimen-text">Your sample text</label><span class="font-id">Boichitro Notebook Hand 2 · Regular</span></div><div class="size-control" data-enhancement hidden><label for="specimen-size">Type size</label><input id="specimen-size" type="range" min="26" max="76" value="46" step="2"><output for="specimen-size" id="specimen-size-value">46 px</output></div></div>
+        <textarea id="specimen-text" lang="bn" rows="2" spellcheck="false" aria-describedby="specimen-hint">পৃথিবীর প্রাকৃতিক বৈচিত্র্য অপরূপ।</textarea>
+        <div class="proof-tools"><p id="specimen-hint">Type or paste Unicode বাংলা. No installation needed.</p><div class="preset-row" data-enhancement hidden><label for="specimen-preset">Sample</label><select id="specimen-preset"><option value="line">A line of prose</option><option value="joins">Conjuncts</option><option value="digits">Numerals</option></select><button type="button" id="load-sample">Load sample</button></div></div>
+        <span class="sr-only" id="specimen-status" role="status"></span>
+      </div>
+      <div class="spec-links"><a href="Boichitro-Notebook-Hand-2.zip" download>Download the offline kit <span aria-hidden="true">↓</span></a><a href="Before-and-after.png">Compare the two font versions <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+  <section class="how wrap" aria-labelledby="how-heading"><p class="kicker"><span class="rule"></span> 02 / The workshop</p><h2 id="how-heading">Make your first letter.</h2>
+    <ol class="steps"><li><span class="index" aria-hidden="true">01</span><h3>Choose a character</h3><p>Start with <span lang="bn">ক</span> or A. Choose the script and the exact letter, mark or supported conjunct you want to replace.</p></li><li><span class="index" aria-hidden="true">02</span><h3>Give it your handwriting</h3><p>Draw on the pad, or import a tightly cropped image of one glyph. Keep the dots and loops; leave out ruled lines. Save the glyph.</p></li><li><span class="index" aria-hidden="true">03</span><h3>Name it and type</h3><p>Export a TrueType (.ttf) font and test it with a new word. Characters and contextual forms you haven’t edited still use the starter.</p></li></ol>
+    <a class="btn primary" href="studio.html">Open the font studio <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+<footer><div class="wrap site-footer"><div><strong>Lipi Lab</strong><p>Bangla English Handwriting to Font Converter</p></div><nav aria-label="Resources"><a href="https://github.com/nhtofa/Bangla-English-Handwriting-to-Font-Converter">GitHub repository</a><a href="OFL.txt">Specimen license</a><a href="web/font/OFL.txt">Studio font license</a></nav></div></footer>
+</body></html>

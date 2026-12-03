@@ -1,0 +1,14 @@
+# Local source material and rendered QA evidence; never distribute personal photos.
+/local-samples/
+/private/
+/qa-output/
+/work/
+.env
+.env.*
+*.py[cod]
+__pycache__/
+.pytest_cache/
+node_modules/
+.DS_Store
+.superpowers/
+.worktrees/
