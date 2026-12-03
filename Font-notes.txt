@@ -1,0 +1,29 @@
+Boichitro Notebook Hand 2 — what is traced, adapted or reconstructed
+
+55 original directly traced glyphs kept unchanged (including comma and hyphen).
+9 additional whole shapes traced from the page:
+  ছ   ←   হয়েছে  [chabeng]
+  ◌ৃ   ←   পৃথক  [rvocalicvowelsignbeng]
+  ◌ূ   ←   মূল  [uuvowelsignbeng]
+  রূ   ←   অপরূপ  [ruubeng]
+  ন্ব   ←   সমন্বয়ের  [nababeng]
+  স্র   ←   স্রোত  [sarabeng]
+  শ্ব   ←   বিশ্বের  [shababeng]
+  ঞ্চ   ←   অঞ্চল  [nyacabeng]
+  ◌ি   ←   ইঙ্গিত  [ivowelsign1beng]
+
+23 adapted glyphs: 7 shapes/dots recovered from joins or other letters on the page, plus 16 transfers or assemblies from genuine pen components. These are not counted as whole directly witnessed glyphs.
+  Examples: the দ্র in সমুদ্র, the স্ম in স্মিথ, the shorter ঈ-কার in জনগোষ্ঠী; ঔ combines the photographed ও body with the rising stroke of ঐ. The double danda ॥ repeats the traced single danda ।.
+366 reconstructed shapes: conventional letter, number or conjunct frames adjusted to directional stroke thickness, pressure variation and the bending of the pen line measured from the photo-derived font.
+151 composite glyphs use existing OpenType placements of the new or preserved component shapes. They are not additional photo samples.
+
+Scope: 602 visible Bengali-script glyphs and shared danda signs, including contextual substitutions and composites, not 602 alphabet letters. All differ visibly from the unmodified base at 96 px. Relative to the first font, 545 now have different effective outlines.
+The remaining 77 out-of-scope glyphs/controls behave as in v1; two of those are the original photo-traced comma and hyphen. Latin letters are not a target. The first font and every one of its 55 native photographic records were preserved.
+
+Page-level check: 16 print forms, found in 26 tested words in v1, now all use direct or photo-derived shapes. Every tested word renders differently with no change in its shaping sequence or placement.
+HarfBuzz: 1562 inputs kept glyph IDs, clusters, advances and mark offsets, including 1369 consonant pairs. Additional focused shaping cases: 28; normalization pairs: 3. GSUB, GPOS, GDEF and cmap kept intact.
+Tests confirm working text and changed outlines, not the author’s exact writing of absent forms. Overall spacing still follows the base font.
+
+Base: Noto Sans Bengali Regular 2.002 · SHA-256 dd9756e276a7c74dcdd24835473105288ee68bec60f2a06376b01a7cbf209fe1
+TTF SHA-256 0558feee6aa097bd3f11932d9aaee9e6ee8bc7e7ad1da5a215a3899bf88f07a1
+Redistributable under SIL OFL 1.1; see OFL.txt.
