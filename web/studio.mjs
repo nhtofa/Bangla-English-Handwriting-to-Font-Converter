@@ -34,6 +34,8 @@ async function boot() {
     if (!targets.some(t=>t.text==='ক') || !targets.some(t=>t.text==='A')) throw new Error('Missing targets');
   } catch { say('The studio files could not load. Reopen this page from the site or serve the folder over localhost, then reload.'); return; }
   const s = new Session();
+  const guide = el('pad-guide'), toggle = el('guide-toggle');
+  toggle.addEventListener('change', () => { guide.hidden = !toggle.checked; });
   const pad = el('ink-pad'), ctx = pad.getContext('2d',{willReadFrequently:true});
   const scripts = el('script-select'), glyphs = el('glyph-select'), file = el('source-image');
   const name = el('family-name'), save = el('save-glyph'), clear = el('clear-ink'), download = el('export-font');
@@ -41,8 +43,9 @@ async function boot() {
   const byId = new Map(targets.map(t=>[t.id,t]));
   const active = () => byId.get(s.current);
   let busy=false, pointer=null, last=null, padHasInk=false, revision=0, exported=0, previousURL=null, previousFace=null, serial=0;
-  const latest = 'Unedited letters and contextual forms, including Bangla conjuncts, keep the base design.';
-  const targetLabel = t => t.label && !t.label.startsWith(t.text) ? `${t.text} · ${t.label}` : t.label || t.text;
+  const latest = 'Unedited shapes come from the starter; some combinations reuse your edited components.';
+  const exportMessage = text => { el('export-result').textContent = text; };
+  const targetLabel = t => t.label || t.text;
   function wipe() { ctx.fillStyle='#fff'; ctx.fillRect(0,0,pad.width,pad.height); padHasInk=false; }
   function renderControls() {
     const hasSaved=s.saved.has(s.current);
@@ -60,7 +63,7 @@ async function boot() {
     scripts.value=t.script; glyphs.lang=t.script;
     glyphs.replaceChildren(...targets.filter(x=>x.script===t.script).map(x=>new Option(targetLabel(x),x.text)));
     glyphs.value=t.text;
-    const sample=el('reference').querySelector('b'); sample.lang=t.script; sample.textContent=t.text;
+    guide.lang=t.script; guide.textContent=targetLabel(t); el('mark-help').hidden=!targetLabel(t).includes('◌');
     pad.setAttribute('aria-label',`Drawing pad for ${targetLabel(t)}`);
   }
   function switchTo(t) {
@@ -96,6 +99,9 @@ async function boot() {
   glyphs.onchange=()=>switchTo(targets.find(t=>t.script===scripts.value && t.text===glyphs.value));
   name.oninput=renderControls;
   const position=e=>padPoint(pad.getBoundingClientRect(),pad.width,pad.height,e.clientX,e.clientY);
+  // Keep Chromium's pan/tap recognizer from swallowing the next button tap
+  // after a pen stroke. Only the ink surface owns touch; the page still scrolls.
+  pad.addEventListener('touchstart', event => { if (event.cancelable) event.preventDefault(); }, {passive:false});
   pad.onpointerdown=e=>{
     if(busy || pointer!==null || e.button!==0) return;
     e.preventDefault(); pointer=e.pointerId; pad.setPointerCapture(pointer); last=position(e);
@@ -119,7 +125,7 @@ async function boot() {
       const img=new Image(); img.src=url; await img.decode();
       const k=Math.min((pad.width-24)/img.naturalWidth,(pad.height-24)/img.naturalHeight);
       const w=img.naturalWidth*k,h=img.naturalHeight*k;
-      wipe(); ctx.drawImage(img,(pad.width-w)/2,(pad.height-h)/2,w,h); padHasInk=true; s.markInk(); say('Image placed on the pad. Check it, then save the glyph.');
+      wipe(); ctx.drawImage(img,(pad.width-w)/2,(pad.height-h)/2,w,h); padHasInk=true; toggle.checked=false; guide.hidden=true; s.markInk(); say('Image placed on the pad. Check it, then save the glyph.');
     } catch { say('Could not read that image. Try another PNG, JPEG, or WebP.'); }
     finally { URL.revokeObjectURL(url); lock(false); }
   };
@@ -135,7 +141,7 @@ async function boot() {
   };
   download.onclick=async()=>{
     const family=name.value.trim(); if(busy || !s.canExport || !family) return;
-    lock(true); say('Building your font…');
+    lock(true); exportMessage('Building your font…');
     try {
       const bytes=await buildTTF(template.slice(),family,s.edits());
       const url=URL.createObjectURL(new Blob([bytes],{type:'font/ttf'}));
@@ -146,9 +152,9 @@ async function boot() {
         if(previousFace) document.fonts.delete(previousFace); previousFace=face;
         preview.style.fontFamily=`"${face.family}", "Studio Base", sans-serif`;
         el('proof-note').textContent=`Showing your last export: ${family}. ${latest}`;
-        say(`Exported ${family}. Type in the preview below to test your font.`);
-      } catch { preview.style.removeProperty('font-family'); el('proof-note').textContent=`Browser preview unavailable; showing the base font. ${latest}`; say('Font downloaded. This browser could not load the preview.'); }
-    } catch(err) { say(`Export failed. ${err.message || 'Try again.'} Your saved glyphs are still here.`); }
+        el('try-export').hidden=false; exportMessage(`Exported ${family}. Your font is ready to preview.`);
+      } catch { el('try-export').hidden=true; preview.style.removeProperty('font-family'); el('proof-note').textContent=`Browser preview unavailable; showing the base font. ${latest}`; exportMessage('Font downloaded. This browser could not load the preview.'); }
+    } catch(err) { exportMessage(`Export failed. ${err.message || 'Try again.'} Your saved glyphs are still here.`); }
     finally { lock(false); }
   };
   window.addEventListener('beforeunload',event=>{ if(s.dirty || (s.saved.size && revision!==exported)) { event.preventDefault(); event.returnValue=''; } });

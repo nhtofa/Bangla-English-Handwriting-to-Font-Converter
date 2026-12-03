@@ -8,7 +8,7 @@ const family = 'Field Notes QA';
 const [url, dest] = process.argv.slice(2);
 if (!dest || !/^https?:\/\/.+\/$/.test(url)) throw Error('usage: node qa/browser.cjs <http(s)://site/path/> <out-dir>');
 const base = new URL(url), out = path.resolve(dest);
-const report = {ok:false, base:url, checks:[], external:[], pageErrors:[]};
+const report = {ok:false, base:url, checks:[], external:[], writes:[], pageErrors:[]};
 let browser, downloadDir, stage = 'launch';
 
 async function tabTo(page, selector) {
@@ -70,6 +70,10 @@ async function landing(page,width) {
   if(!await page.evaluate(()=>document.activeElement.matches('textarea#specimen-text'))) await tabTo(page,'textarea#specimen-text');
   await page.keyboard.down('Control'); await page.keyboard.press('a'); await page.keyboard.up('Control'); await page.keyboard.sendCharacter('কথা A quick note');
   assert.equal(await page.$eval('#specimen-text',e=>e.value),'কথা A quick note');
+  await page.focus('#specimen-size'); await page.keyboard.press('ArrowRight');
+  assert.equal(await page.$eval('#specimen-text',e=>getComputedStyle(e).fontSize),'48px');
+  await page.select('#specimen-preset','digits'); await page.focus('#load-sample'); await page.keyboard.press('Enter');
+  assert.ok((await page.$eval('#specimen-text',e=>e.value)).includes('০১২৩৪৫৬৭৮৯'));
   await tabTo(page,studio); await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.keyboard.press('Enter')]);
   assert.equal(new URL(page.url()).pathname,new URL('studio.html',base).pathname);
   await fits(page,width); report.checks.push({width,landing:'keyboard specimen and studio navigation',kit:href});
@@ -138,27 +142,39 @@ async function desktop(page) {
 (async()=>{
   try {
     await fs.mkdir(out,{recursive:true}); downloadDir=await fs.mkdtemp(path.join(out,'downloads-'));
-    browser=await puppeteer.launch({headless:true,executablePath:process.env.PUPPETEER_EXECUTABLE_PATH||'/usr/local/bin/google-chrome',args:process.getuid?.()===0?['--no-sandbox']:[]});
+    browser=await puppeteer.launch({headless:true,executablePath:process.env.PUPPETEER_EXECUTABLE_PATH||puppeteer.executablePath(),args:process.getuid?.()===0?['--no-sandbox']:[]});
     for(const width of [320,390,1280]) {
       const page=await browser.newPage(); page.setDefaultTimeout(12000);
       await page.setViewport({width,height:800,deviceScaleFactor:1,isMobile:width<500,hasTouch:width<500});
-      await page.setBypassServiceWorker(true); await page.setRequestInterception(true);
+      // Each viewport exercises a cold visit, not a 304 from an earlier tab.
+      await page.setCacheEnabled(false); await page.setBypassServiceWorker(true); await page.setRequestInterception(true);
       const network=await page.createCDPSession(); await network.send('Network.enable');
       for(const event of ['Network.webSocketCreated','Network.webTransportCreated']) network.on(event,({url})=>{
         if(new URL(url.replace(/^ws/, 'http')).origin!==base.origin) report.external.push(url);
       });
       page.on('request',r=>{const u=new URL(r.url());const bad=!['data:','about:'].includes(u.protocol) && u.origin!==base.origin;
+        if(/^https?:$/.test(u.protocol) && !['GET','HEAD'].includes(r.method()))report.writes.push({method:r.method(),path:u.pathname});
         if(bad)report.external.push(r.url()); (bad?r.abort():r.continue()).catch(()=>{});});
       page.on('pageerror',e=>report.pageErrors.push(String(e)));
       stage=`landing ${width}`; await landing(page,width);
       stage=`studio ${width}`; await tabTo(page,'#script-select'); await tabTo(page,'#glyph-select');
+      // A tracing reference is a visual layer, not saved handwriting.
+      const noInk = await page.$eval('#ink-pad', c=>c.toDataURL());
+      assert.ok(await page.$('#guide-toggle'), 'missing optional tracing guide');
+      await page.waitForFunction(()=>document.querySelector('#guide-toggle').checked && !document.querySelector('#pad-guide').hidden);
+      await tabTo(page,'#guide-toggle'); await page.keyboard.press('Space');
+      assert.ok(await page.$eval('#pad-guide',e=>e.hidden));
+      assert.equal(await page.$eval('#ink-pad', c=>c.toDataURL()),noInk);
+      assert.ok(await page.$eval('#save-glyph', b=>b.disabled), 'a printed reference must not count as ink');
       if(width<500){await choose(page,'bn','ক'); await page.click('#clear-ink'); const before=await draw(page,true);
         await page.tap('#clear-ink'); await page.waitForFunction(b=>document.querySelector('#ink-pad').toDataURL()===b,{},before);
         report.checks.push({width,touch:'canvas changed and cleared'});
       } else await desktop(page);
-      await page.waitForNetworkIdle(); await fits(page,width); await page.close();
+      // CDP CSS inspection can enqueue DevTools-only stylesheet loads. Wait on the
+      // user's actual rendering condition instead of those unrelated requests.
+      await page.evaluate(()=>document.fonts.ready.then(()=>true)); await fits(page,width); await page.close();
     }
-    assert.deepEqual(report.external,[],'off-origin requests'); assert.deepEqual(report.pageErrors,[],'page errors'); report.ok=true;
+    assert.deepEqual(report.external,[],'off-origin requests'); assert.deepEqual(report.writes,[],'no handwriting or preview submissions'); assert.deepEqual(report.pageErrors,[],'page errors'); report.ok=true;
   } catch(e) {report.failure={stage,message:String(e)}; process.exitCode=1;}
   finally {if(browser)await browser.close(); if(downloadDir && !(await fs.readdir(downloadDir)).length)await fs.rmdir(downloadDir);
     const json=JSON.stringify(report,null,2); await fs.writeFile(path.join(out,'browser.json'),json+'\n');console.log(json);}

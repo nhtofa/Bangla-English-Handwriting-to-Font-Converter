@@ -12,7 +12,14 @@ Draw **ক** and **A** in your own hand, then type with both in the same font. L
 2. **Save it, then add another.** Select **Save glyph**. Switch to **English → A**, draw or import it, and save again. You don’t have to fill the alphabet: unedited shapes use the starter font.
 3. **Name, export and type.** Give the family a distinct name, such as `Riverbank Hand`. Select **Download .ttf**, then type `কাগজ · A page` in the preview. Export before closing or reloading the tab; the studio does not keep a project history.
 
-The selector includes Bengali letters, digits, signs and selected conjuncts, plus English letters, digits and punctuation. **ক and ক্ষ are different drawing targets.** Some words use contextual forms the editor does not expose. The studio keeps the starter’s rules for joining and positioning; replacing one character does not redraw every word containing it. It is a glyph editor, not whole-page OCR or a Bengali keyboard.
+The selector offers **107 Bangla targets** (including 14 conjuncts) and **94 English/ASCII targets**. **ক and ক্ষ are different drawing targets.** Some words use contextual forms the editor does not expose. The studio keeps the starter’s rules for joining and positioning; replacing one character does not redraw every word containing it. It is a glyph editor, not whole-page OCR or a Bengali keyboard.
+
+<details>
+<summary>See the workbench with a saved letter</summary>
+
+![Font Studio after drawing and saving a sample A: the pad, saved glyph, family name and TTF download are visible.](docs/images/studio.png)
+
+</details>
 
 ## Prefer a ready-made Bengali font?
 
