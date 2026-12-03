@@ -1,0 +1,1208 @@
+[
+  {
+    "id": 9,
+    "text": "ঀ",
+    "label": "ঀ",
+    "script": "bn"
+  },
+  {
+    "id": 10,
+    "text": "ঁ",
+    "label": "◌ঁ",
+    "script": "bn"
+  },
+  {
+    "id": 11,
+    "text": "ং",
+    "label": "◌ং",
+    "script": "bn"
+  },
+  {
+    "id": 12,
+    "text": "ঃ",
+    "label": "◌ঃ",
+    "script": "bn"
+  },
+  {
+    "id": 13,
+    "text": "অ",
+    "label": "অ",
+    "script": "bn"
+  },
+  {
+    "id": 14,
+    "text": "আ",
+    "label": "আ",
+    "script": "bn"
+  },
+  {
+    "id": 15,
+    "text": "ই",
+    "label": "ই",
+    "script": "bn"
+  },
+  {
+    "id": 16,
+    "text": "ঈ",
+    "label": "ঈ",
+    "script": "bn"
+  },
+  {
+    "id": 17,
+    "text": "উ",
+    "label": "উ",
+    "script": "bn"
+  },
+  {
+    "id": 18,
+    "text": "ঊ",
+    "label": "ঊ",
+    "script": "bn"
+  },
+  {
+    "id": 19,
+    "text": "ঋ",
+    "label": "ঋ",
+    "script": "bn"
+  },
+  {
+    "id": 20,
+    "text": "ঌ",
+    "label": "ঌ",
+    "script": "bn"
+  },
+  {
+    "id": 21,
+    "text": "এ",
+    "label": "এ",
+    "script": "bn"
+  },
+  {
+    "id": 22,
+    "text": "ঐ",
+    "label": "ঐ",
+    "script": "bn"
+  },
+  {
+    "id": 23,
+    "text": "ও",
+    "label": "ও",
+    "script": "bn"
+  },
+  {
+    "id": 24,
+    "text": "ঔ",
+    "label": "ঔ",
+    "script": "bn"
+  },
+  {
+    "id": 25,
+    "text": "ক",
+    "label": "ক",
+    "script": "bn"
+  },
+  {
+    "id": 26,
+    "text": "খ",
+    "label": "খ",
+    "script": "bn"
+  },
+  {
+    "id": 27,
+    "text": "গ",
+    "label": "গ",
+    "script": "bn"
+  },
+  {
+    "id": 28,
+    "text": "ঘ",
+    "label": "ঘ",
+    "script": "bn"
+  },
+  {
+    "id": 29,
+    "text": "ঙ",
+    "label": "ঙ",
+    "script": "bn"
+  },
+  {
+    "id": 30,
+    "text": "চ",
+    "label": "চ",
+    "script": "bn"
+  },
+  {
+    "id": 31,
+    "text": "ছ",
+    "label": "ছ",
+    "script": "bn"
+  },
+  {
+    "id": 32,
+    "text": "জ",
+    "label": "জ",
+    "script": "bn"
+  },
+  {
+    "id": 33,
+    "text": "ঝ",
+    "label": "ঝ",
+    "script": "bn"
+  },
+  {
+    "id": 34,
+    "text": "ঞ",
+    "label": "ঞ",
+    "script": "bn"
+  },
+  {
+    "id": 35,
+    "text": "ট",
+    "label": "ট",
+    "script": "bn"
+  },
+  {
+    "id": 36,
+    "text": "ঠ",
+    "label": "ঠ",
+    "script": "bn"
+  },
+  {
+    "id": 37,
+    "text": "ড",
+    "label": "ড",
+    "script": "bn"
+  },
+  {
+    "id": 38,
+    "text": "ঢ",
+    "label": "ঢ",
+    "script": "bn"
+  },
+  {
+    "id": 39,
+    "text": "ণ",
+    "label": "ণ",
+    "script": "bn"
+  },
+  {
+    "id": 40,
+    "text": "ত",
+    "label": "ত",
+    "script": "bn"
+  },
+  {
+    "id": 41,
+    "text": "থ",
+    "label": "থ",
+    "script": "bn"
+  },
+  {
+    "id": 42,
+    "text": "দ",
+    "label": "দ",
+    "script": "bn"
+  },
+  {
+    "id": 43,
+    "text": "ধ",
+    "label": "ধ",
+    "script": "bn"
+  },
+  {
+    "id": 44,
+    "text": "ন",
+    "label": "ন",
+    "script": "bn"
+  },
+  {
+    "id": 45,
+    "text": "প",
+    "label": "প",
+    "script": "bn"
+  },
+  {
+    "id": 46,
+    "text": "ফ",
+    "label": "ফ",
+    "script": "bn"
+  },
+  {
+    "id": 47,
+    "text": "ব",
+    "label": "ব",
+    "script": "bn"
+  },
+  {
+    "id": 48,
+    "text": "ভ",
+    "label": "ভ",
+    "script": "bn"
+  },
+  {
+    "id": 49,
+    "text": "ম",
+    "label": "ম",
+    "script": "bn"
+  },
+  {
+    "id": 50,
+    "text": "য",
+    "label": "য",
+    "script": "bn"
+  },
+  {
+    "id": 51,
+    "text": "র",
+    "label": "র",
+    "script": "bn"
+  },
+  {
+    "id": 52,
+    "text": "ল",
+    "label": "ল",
+    "script": "bn"
+  },
+  {
+    "id": 53,
+    "text": "শ",
+    "label": "শ",
+    "script": "bn"
+  },
+  {
+    "id": 54,
+    "text": "ষ",
+    "label": "ষ",
+    "script": "bn"
+  },
+  {
+    "id": 55,
+    "text": "স",
+    "label": "স",
+    "script": "bn"
+  },
+  {
+    "id": 56,
+    "text": "হ",
+    "label": "হ",
+    "script": "bn"
+  },
+  {
+    "id": 57,
+    "text": "়",
+    "label": "◌়",
+    "script": "bn"
+  },
+  {
+    "id": 58,
+    "text": "ঽ",
+    "label": "ঽ",
+    "script": "bn"
+  },
+  {
+    "id": 59,
+    "text": "া",
+    "label": "◌া",
+    "script": "bn"
+  },
+  {
+    "id": 60,
+    "text": "ি",
+    "label": "◌ি",
+    "script": "bn"
+  },
+  {
+    "id": 61,
+    "text": "ী",
+    "label": "◌ী",
+    "script": "bn"
+  },
+  {
+    "id": 62,
+    "text": "ু",
+    "label": "◌ু",
+    "script": "bn"
+  },
+  {
+    "id": 63,
+    "text": "ূ",
+    "label": "◌ূ",
+    "script": "bn"
+  },
+  {
+    "id": 64,
+    "text": "ৃ",
+    "label": "◌ৃ",
+    "script": "bn"
+  },
+  {
+    "id": 65,
+    "text": "ৄ",
+    "label": "◌ৄ",
+    "script": "bn"
+  },
+  {
+    "id": 398,
+    "text": "ে",
+    "label": "◌ে",
+    "script": "bn"
+  },
+  {
+    "id": 403,
+    "text": "ৈ",
+    "label": "◌ৈ",
+    "script": "bn"
+  },
+  {
+    "id": 70,
+    "text": "্",
+    "label": "◌্",
+    "script": "bn"
+  },
+  {
+    "id": 71,
+    "text": "ৎ",
+    "label": "ৎ",
+    "script": "bn"
+  },
+  {
+    "id": 72,
+    "text": "ৗ",
+    "label": "◌ৗ",
+    "script": "bn"
+  },
+  {
+    "id": 76,
+    "text": "ৠ",
+    "label": "ৠ",
+    "script": "bn"
+  },
+  {
+    "id": 77,
+    "text": "ৡ",
+    "label": "ৡ",
+    "script": "bn"
+  },
+  {
+    "id": 78,
+    "text": "ৢ",
+    "label": "◌ৢ",
+    "script": "bn"
+  },
+  {
+    "id": 79,
+    "text": "ৣ",
+    "label": "◌ৣ",
+    "script": "bn"
+  },
+  {
+    "id": 80,
+    "text": "০",
+    "label": "০",
+    "script": "bn"
+  },
+  {
+    "id": 81,
+    "text": "১",
+    "label": "১",
+    "script": "bn"
+  },
+  {
+    "id": 82,
+    "text": "২",
+    "label": "২",
+    "script": "bn"
+  },
+  {
+    "id": 83,
+    "text": "৩",
+    "label": "৩",
+    "script": "bn"
+  },
+  {
+    "id": 84,
+    "text": "৪",
+    "label": "৪",
+    "script": "bn"
+  },
+  {
+    "id": 85,
+    "text": "৫",
+    "label": "৫",
+    "script": "bn"
+  },
+  {
+    "id": 86,
+    "text": "৬",
+    "label": "৬",
+    "script": "bn"
+  },
+  {
+    "id": 87,
+    "text": "৭",
+    "label": "৭",
+    "script": "bn"
+  },
+  {
+    "id": 88,
+    "text": "৮",
+    "label": "৮",
+    "script": "bn"
+  },
+  {
+    "id": 89,
+    "text": "৯",
+    "label": "৯",
+    "script": "bn"
+  },
+  {
+    "id": 90,
+    "text": "ৰ",
+    "label": "ৰ",
+    "script": "bn"
+  },
+  {
+    "id": 91,
+    "text": "ৱ",
+    "label": "ৱ",
+    "script": "bn"
+  },
+  {
+    "id": 92,
+    "text": "৲",
+    "label": "৲",
+    "script": "bn"
+  },
+  {
+    "id": 93,
+    "text": "৳",
+    "label": "৳",
+    "script": "bn"
+  },
+  {
+    "id": 94,
+    "text": "৴",
+    "label": "৴",
+    "script": "bn"
+  },
+  {
+    "id": 95,
+    "text": "৵",
+    "label": "৵",
+    "script": "bn"
+  },
+  {
+    "id": 96,
+    "text": "৶",
+    "label": "৶",
+    "script": "bn"
+  },
+  {
+    "id": 97,
+    "text": "৷",
+    "label": "৷",
+    "script": "bn"
+  },
+  {
+    "id": 98,
+    "text": "৸",
+    "label": "৸",
+    "script": "bn"
+  },
+  {
+    "id": 99,
+    "text": "৹",
+    "label": "৹",
+    "script": "bn"
+  },
+  {
+    "id": 100,
+    "text": "৺",
+    "label": "৺",
+    "script": "bn"
+  },
+  {
+    "id": 101,
+    "text": "৻",
+    "label": "৻",
+    "script": "bn"
+  },
+  {
+    "id": 102,
+    "text": "ৼ",
+    "label": "ৼ",
+    "script": "bn"
+  },
+  {
+    "id": 103,
+    "text": "৽",
+    "label": "৽",
+    "script": "bn"
+  },
+  {
+    "id": 104,
+    "text": "৾",
+    "label": "◌৾",
+    "script": "bn"
+  },
+  {
+    "id": 105,
+    "text": "।",
+    "label": "।",
+    "script": "bn"
+  },
+  {
+    "id": 106,
+    "text": "॥",
+    "label": "॥",
+    "script": "bn"
+  },
+  {
+    "id": 135,
+    "text": "ক্ষ",
+    "label": "ক্ষ",
+    "script": "bn"
+  },
+  {
+    "id": 143,
+    "text": "জ্ঞ",
+    "label": "জ্ঞ",
+    "script": "bn"
+  },
+  {
+    "id": 138,
+    "text": "ঙ্ক",
+    "label": "ঙ্ক",
+    "script": "bn"
+  },
+  {
+    "id": 139,
+    "text": "ঙ্গ",
+    "label": "ঙ্গ",
+    "script": "bn"
+  },
+  {
+    "id": 145,
+    "text": "ঞ্চ",
+    "label": "ঞ্চ",
+    "script": "bn"
+  },
+  {
+    "id": 148,
+    "text": "ঞ্জ",
+    "label": "ঞ্জ",
+    "script": "bn"
+  },
+  {
+    "id": 149,
+    "text": "ড্ড",
+    "label": "ড্ড",
+    "script": "bn"
+  },
+  {
+    "id": 150,
+    "text": "ণ্ড",
+    "label": "ণ্ড",
+    "script": "bn"
+  },
+  {
+    "id": 151,
+    "text": "ত্ত",
+    "label": "ত্ত",
+    "script": "bn"
+  },
+  {
+    "id": 154,
+    "text": "ত্র",
+    "label": "ত্র",
+    "script": "bn"
+  },
+  {
+    "id": 155,
+    "text": "দ্দ",
+    "label": "দ্দ",
+    "script": "bn"
+  },
+  {
+    "id": 165,
+    "text": "ব্দ",
+    "label": "ব্দ",
+    "script": "bn"
+  },
+  {
+    "id": 178,
+    "text": "ষ্ণ",
+    "label": "ষ্ণ",
+    "script": "bn"
+  },
+  {
+    "id": 180,
+    "text": "হ্ম",
+    "label": "হ্ম",
+    "script": "bn"
+  },
+  {
+    "id": 448,
+    "text": "A",
+    "label": "A",
+    "script": "en"
+  },
+  {
+    "id": 449,
+    "text": "B",
+    "label": "B",
+    "script": "en"
+  },
+  {
+    "id": 450,
+    "text": "C",
+    "label": "C",
+    "script": "en"
+  },
+  {
+    "id": 451,
+    "text": "D",
+    "label": "D",
+    "script": "en"
+  },
+  {
+    "id": 452,
+    "text": "E",
+    "label": "E",
+    "script": "en"
+  },
+  {
+    "id": 453,
+    "text": "F",
+    "label": "F",
+    "script": "en"
+  },
+  {
+    "id": 454,
+    "text": "G",
+    "label": "G",
+    "script": "en"
+  },
+  {
+    "id": 455,
+    "text": "H",
+    "label": "H",
+    "script": "en"
+  },
+  {
+    "id": 456,
+    "text": "I",
+    "label": "I",
+    "script": "en"
+  },
+  {
+    "id": 457,
+    "text": "J",
+    "label": "J",
+    "script": "en"
+  },
+  {
+    "id": 458,
+    "text": "K",
+    "label": "K",
+    "script": "en"
+  },
+  {
+    "id": 459,
+    "text": "L",
+    "label": "L",
+    "script": "en"
+  },
+  {
+    "id": 460,
+    "text": "M",
+    "label": "M",
+    "script": "en"
+  },
+  {
+    "id": 461,
+    "text": "N",
+    "label": "N",
+    "script": "en"
+  },
+  {
+    "id": 462,
+    "text": "O",
+    "label": "O",
+    "script": "en"
+  },
+  {
+    "id": 463,
+    "text": "P",
+    "label": "P",
+    "script": "en"
+  },
+  {
+    "id": 464,
+    "text": "Q",
+    "label": "Q",
+    "script": "en"
+  },
+  {
+    "id": 465,
+    "text": "R",
+    "label": "R",
+    "script": "en"
+  },
+  {
+    "id": 466,
+    "text": "S",
+    "label": "S",
+    "script": "en"
+  },
+  {
+    "id": 467,
+    "text": "T",
+    "label": "T",
+    "script": "en"
+  },
+  {
+    "id": 468,
+    "text": "U",
+    "label": "U",
+    "script": "en"
+  },
+  {
+    "id": 469,
+    "text": "V",
+    "label": "V",
+    "script": "en"
+  },
+  {
+    "id": 470,
+    "text": "W",
+    "label": "W",
+    "script": "en"
+  },
+  {
+    "id": 471,
+    "text": "X",
+    "label": "X",
+    "script": "en"
+  },
+  {
+    "id": 472,
+    "text": "Y",
+    "label": "Y",
+    "script": "en"
+  },
+  {
+    "id": 473,
+    "text": "Z",
+    "label": "Z",
+    "script": "en"
+  },
+  {
+    "id": 478,
+    "text": "a",
+    "label": "a",
+    "script": "en"
+  },
+  {
+    "id": 479,
+    "text": "b",
+    "label": "b",
+    "script": "en"
+  },
+  {
+    "id": 480,
+    "text": "c",
+    "label": "c",
+    "script": "en"
+  },
+  {
+    "id": 481,
+    "text": "d",
+    "label": "d",
+    "script": "en"
+  },
+  {
+    "id": 482,
+    "text": "e",
+    "label": "e",
+    "script": "en"
+  },
+  {
+    "id": 483,
+    "text": "f",
+    "label": "f",
+    "script": "en"
+  },
+  {
+    "id": 484,
+    "text": "g",
+    "label": "g",
+    "script": "en"
+  },
+  {
+    "id": 485,
+    "text": "h",
+    "label": "h",
+    "script": "en"
+  },
+  {
+    "id": 486,
+    "text": "i",
+    "label": "i",
+    "script": "en"
+  },
+  {
+    "id": 487,
+    "text": "j",
+    "label": "j",
+    "script": "en"
+  },
+  {
+    "id": 488,
+    "text": "k",
+    "label": "k",
+    "script": "en"
+  },
+  {
+    "id": 489,
+    "text": "l",
+    "label": "l",
+    "script": "en"
+  },
+  {
+    "id": 490,
+    "text": "m",
+    "label": "m",
+    "script": "en"
+  },
+  {
+    "id": 491,
+    "text": "n",
+    "label": "n",
+    "script": "en"
+  },
+  {
+    "id": 492,
+    "text": "o",
+    "label": "o",
+    "script": "en"
+  },
+  {
+    "id": 493,
+    "text": "p",
+    "label": "p",
+    "script": "en"
+  },
+  {
+    "id": 494,
+    "text": "q",
+    "label": "q",
+    "script": "en"
+  },
+  {
+    "id": 495,
+    "text": "r",
+    "label": "r",
+    "script": "en"
+  },
+  {
+    "id": 496,
+    "text": "s",
+    "label": "s",
+    "script": "en"
+  },
+  {
+    "id": 497,
+    "text": "t",
+    "label": "t",
+    "script": "en"
+  },
+  {
+    "id": 498,
+    "text": "u",
+    "label": "u",
+    "script": "en"
+  },
+  {
+    "id": 499,
+    "text": "v",
+    "label": "v",
+    "script": "en"
+  },
+  {
+    "id": 500,
+    "text": "w",
+    "label": "w",
+    "script": "en"
+  },
+  {
+    "id": 501,
+    "text": "x",
+    "label": "x",
+    "script": "en"
+  },
+  {
+    "id": 502,
+    "text": "y",
+    "label": "y",
+    "script": "en"
+  },
+  {
+    "id": 503,
+    "text": "z",
+    "label": "z",
+    "script": "en"
+  },
+  {
+    "id": 432,
+    "text": "0",
+    "label": "0",
+    "script": "en"
+  },
+  {
+    "id": 433,
+    "text": "1",
+    "label": "1",
+    "script": "en"
+  },
+  {
+    "id": 434,
+    "text": "2",
+    "label": "2",
+    "script": "en"
+  },
+  {
+    "id": 435,
+    "text": "3",
+    "label": "3",
+    "script": "en"
+  },
+  {
+    "id": 436,
+    "text": "4",
+    "label": "4",
+    "script": "en"
+  },
+  {
+    "id": 437,
+    "text": "5",
+    "label": "5",
+    "script": "en"
+  },
+  {
+    "id": 438,
+    "text": "6",
+    "label": "6",
+    "script": "en"
+  },
+  {
+    "id": 439,
+    "text": "7",
+    "label": "7",
+    "script": "en"
+  },
+  {
+    "id": 440,
+    "text": "8",
+    "label": "8",
+    "script": "en"
+  },
+  {
+    "id": 441,
+    "text": "9",
+    "label": "9",
+    "script": "en"
+  },
+  {
+    "id": 130,
+    "text": "!",
+    "label": "!",
+    "script": "en"
+  },
+  {
+    "id": 418,
+    "text": "\"",
+    "label": "\"",
+    "script": "en"
+  },
+  {
+    "id": 419,
+    "text": "#",
+    "label": "#",
+    "script": "en"
+  },
+  {
+    "id": 420,
+    "text": "$",
+    "label": "$",
+    "script": "en"
+  },
+  {
+    "id": 421,
+    "text": "%",
+    "label": "%",
+    "script": "en"
+  },
+  {
+    "id": 422,
+    "text": "&",
+    "label": "&",
+    "script": "en"
+  },
+  {
+    "id": 423,
+    "text": "'",
+    "label": "'",
+    "script": "en"
+  },
+  {
+    "id": 424,
+    "text": "(",
+    "label": "(",
+    "script": "en"
+  },
+  {
+    "id": 425,
+    "text": ")",
+    "label": ")",
+    "script": "en"
+  },
+  {
+    "id": 426,
+    "text": "*",
+    "label": "*",
+    "script": "en"
+  },
+  {
+    "id": 427,
+    "text": "+",
+    "label": "+",
+    "script": "en"
+  },
+  {
+    "id": 428,
+    "text": ",",
+    "label": ",",
+    "script": "en"
+  },
+  {
+    "id": 429,
+    "text": "-",
+    "label": "-",
+    "script": "en"
+  },
+  {
+    "id": 430,
+    "text": ".",
+    "label": ".",
+    "script": "en"
+  },
+  {
+    "id": 431,
+    "text": "/",
+    "label": "/",
+    "script": "en"
+  },
+  {
+    "id": 442,
+    "text": ":",
+    "label": ":",
+    "script": "en"
+  },
+  {
+    "id": 443,
+    "text": ";",
+    "label": ";",
+    "script": "en"
+  },
+  {
+    "id": 444,
+    "text": "<",
+    "label": "<",
+    "script": "en"
+  },
+  {
+    "id": 445,
+    "text": "=",
+    "label": "=",
+    "script": "en"
+  },
+  {
+    "id": 446,
+    "text": ">",
+    "label": ">",
+    "script": "en"
+  },
+  {
+    "id": 131,
+    "text": "?",
+    "label": "?",
+    "script": "en"
+  },
+  {
+    "id": 447,
+    "text": "@",
+    "label": "@",
+    "script": "en"
+  },
+  {
+    "id": 124,
+    "text": "[",
+    "label": "[",
+    "script": "en"
+  },
+  {
+    "id": 474,
+    "text": "\\",
+    "label": "\\",
+    "script": "en"
+  },
+  {
+    "id": 125,
+    "text": "]",
+    "label": "]",
+    "script": "en"
+  },
+  {
+    "id": 475,
+    "text": "^",
+    "label": "^",
+    "script": "en"
+  },
+  {
+    "id": 476,
+    "text": "_",
+    "label": "_",
+    "script": "en"
+  },
+  {
+    "id": 477,
+    "text": "`",
+    "label": "`",
+    "script": "en"
+  },
+  {
+    "id": 122,
+    "text": "{",
+    "label": "{",
+    "script": "en"
+  },
+  {
+    "id": 504,
+    "text": "|",
+    "label": "|",
+    "script": "en"
+  },
+  {
+    "id": 123,
+    "text": "}",
+    "label": "}",
+    "script": "en"
+  },
+  {
+    "id": 505,
+    "text": "~",
+    "label": "~",
+    "script": "en"
+  }
+]
