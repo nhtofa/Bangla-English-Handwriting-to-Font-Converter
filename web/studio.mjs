@@ -1,3 +1,5 @@
+import { checkImageFile } from './image-limits.mjs';
+
 export class Session {
   current = null; dirty = false; saved = new Map();
   select(id, discard = false) {
@@ -120,14 +122,17 @@ async function boot() {
     const selected=file.files[0]; file.value=''; if(!selected || busy) return;
     if (!['image/png','image/jpeg','image/webp'].includes(selected.type)) { say('Choose a PNG, JPEG, or WebP image. Your pad was not changed.'); return; }
     if (s.dirty && !window.confirm('Replace the unsaved ink on this pad with the selected image?')) { say('Import cancelled. Your ink is unchanged.'); return; }
-    lock(true); const url=URL.createObjectURL(selected);
+    lock(true); let url;
     try {
+      try { await checkImageFile(selected); }
+      catch (err) { say(err.message || 'Could not inspect this image.'); return; }
+      url=URL.createObjectURL(selected);
       const img=new Image(); img.src=url; await img.decode();
       const k=Math.min((pad.width-24)/img.naturalWidth,(pad.height-24)/img.naturalHeight);
       const w=img.naturalWidth*k,h=img.naturalHeight*k;
       wipe(); ctx.drawImage(img,(pad.width-w)/2,(pad.height-h)/2,w,h); padHasInk=true; toggle.checked=false; guide.hidden=true; s.markInk(); say('Image placed on the pad. Check it, then save the glyph.');
     } catch { say('Could not read that image. Try another PNG, JPEG, or WebP.'); }
-    finally { URL.revokeObjectURL(url); lock(false); }
+    finally { if (url) URL.revokeObjectURL(url); lock(false); }
   };
   save.onclick=async()=>{
     if(!s.dirty || busy) return; lock(true);
